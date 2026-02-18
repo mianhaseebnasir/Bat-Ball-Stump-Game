@@ -63,7 +63,7 @@ Event handling with inline JavaScript
 
 👨‍💻 Author
 
-Mian Haseeb Nasir
+@Mian Haseeb Nasir
 
 MERN-Stack & AI Developer
 
